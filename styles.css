@@ -2,7 +2,10 @@
 
 body {
     background-color: #141414;
-    overflow-x: hidden;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100dvh;
 }
 
 button {
@@ -42,6 +45,27 @@ a {
     color: white;
 }
 
+a[aria-disabled] {
+    pointer-events: none;
+}
+
+li {
+    list-style-type: none;
+}
+
+address {
+    margin: 0;
+    font-family: Inter;
+    color: hsl(75, 94%, 57%);
+    padding: 0;
+    font-weight: 600;
+    font-style: normal;
+}
+
+.social {
+    margin-right: 40px;
+}
+
 .flex-box {
     display: flex;
     align-items: center;
@@ -51,6 +75,9 @@ a {
 
 .container { 
     display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
     background-color: #1f1f1f; 
     height: 500px;
     width: 300px;
@@ -61,14 +88,6 @@ a {
 
 .profile {
     padding: 2px;
-}
-
-.city {
-    margin: 0;
-    font-family: Inter;
-    color: hsl(75, 94%, 57%);
-    padding: 0;
-    font-weight: 600;
 }
 
 .name {
